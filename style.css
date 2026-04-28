@@ -1,0 +1,9 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+h1{
+    background-color: burlywood;
+    color: darkblue;
+    border: 2px solid black;
+}

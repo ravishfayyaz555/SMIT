@@ -7,3 +7,13 @@ h1{
     color: darkblue;
     border: 2px solid black;
 }
+p{
+    background-color: darkgreen;
+    color: white;
+    word-spacing: 5px;
+}
+ul{
+    background-color: cadetblue;
+    counter-reset: grey;
+    border: 2px solid pink;
+}
